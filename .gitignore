@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# Trained model (too large for GitHub, see README)
+backend/saved_berturk_trsav1_model/
+
+# Flutter/Dart build artifacts
+flutter_app/build/
+flutter_app/.dart_tool/
+
+# IDE
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

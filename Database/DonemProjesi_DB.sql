@@ -1,0 +1,2 @@
+SELECT * FROM public.analyses
+ORDER BY id ASC LIMIT 1000
