@@ -8,7 +8,6 @@ BERTurk tabanlı, Türkçe metinler üzerinde duygu analizi (pozitif / negatif /
 - **flutter_app/** — Kullanıcı arayüzü (Flutter)
 - **Database/** — PostgreSQL şema/sorgu dosyaları
 - **model_training/** — Modelin eğitildiği Jupyter notebook
-- **rapor/** — Proje raporu (PDF)
 
 ## Veri Seti ve Atıf
 
